@@ -1,0 +1,16 @@
+{
+  "name": "sprite-forge",
+  "version": "0.1.0",
+  "description": "Merge SVG icon files into a symbol sprite and print a JSON index.",
+  "type": "module",
+  "bin": {
+    "sprite": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/sprite.ts"
+  },
+  "author": "1rXpURI",
+  "license": "MIT"
+}
